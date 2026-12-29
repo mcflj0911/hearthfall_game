@@ -2,13 +2,12 @@
 
 A creature-collecting adventure with a home to rebuild. By PGZTMBD, for Windows.
 
-Catch and raise 209 monsters, earn twelve Warden badges and uncover what the Hollow Circle is after.
+Catch and raise 218 monsters, earn twelve Warden badges and uncover what the Hollow Circle is after.
 
 ## Download and play
 
-1. Download **Hearthfall-1.0.0-windows.zip**.
-2. Unzip the whole folder.
-3. Double-click **Hearthfall.exe**. Nothing else needs to be installed; the first start takes a few seconds.
+1. Download [**Hearthfall.exe**](https://mcflj0911.github.io/hearthfall_game/Hearthfall-1.0.0/Hearthfall.exe).
+2. Double-click it. Nothing else needs to be installed; the first start takes a few seconds.
 
 ## Before you play
 
@@ -18,7 +17,7 @@ Catch and raise 209 monsters, earn twelve Warden badges and uncover what the Hol
 
 ## What's inside
 
-- 209 one-of-a-kind creatures with evolutions, stories and signature moves
+- 218 one-of-a-kind creatures with evolutions, stories and signature moves
 - Nine starters, one for each element, and moves that carry two elements at once
 - Battles of up to three against three, with weather and status effects
 - Eight gyms, a long story and side quests
@@ -40,8 +39,8 @@ You can change these in Settings. A gamepad works too.
 
 ## Player's guide
 
-Read it online on this repository's GitHub page (`index.html`). The download includes the same page (open it in any browser; it works offline) and **WIKI.md**.
+Read it online on this repository's GitHub page (`index.html`). The game's folder includes the same page (open it in any browser; it works offline) and **WIKI.md**.
 
 ## Saves
 
-Saves are kept in `%APPDATA%\Hearthfall`, so replacing the game folder does not erase them.
+Saves are kept in `%APPDATA%\Hearthfall`, so replacing the game does not erase them.

@@ -1,8 +1,8 @@
 HEARTHFALL 1.0.0
 by PGZTMBD
 
-Unzip the whole folder first, then double-click Hearthfall.exe. Nothing else
-needs to be installed. The first start takes a few seconds.
+Double-click Hearthfall.exe. Nothing else needs to be installed. The first
+start takes a few seconds.
 
 BEFORE YOU PLAY
 * Windows may say "Windows protected your PC" (unknown publisher). This is
